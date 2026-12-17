@@ -1,3 +1,9 @@
+![Let Be Free](Gfx/LetBeFree.jpeg)
+
+<br>
+
+---
+
 ***I saw the Goodbaderness, unlike Zen, is telling - your doubts and fears. Those ruin you. Because they ruin everybody.***
 - It's not the experience - the rise, the fortune, the understanding what is yours is experience;
   - the projection of ruins you call psychological, because you say:
