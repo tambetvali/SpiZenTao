@@ -597,3 +597,40 @@ And do not destroy an experience before it has had the chance to become one.
 **Let people be free.**
 
 **See what is there, rather than what fear tells you must be there.**
+
+---
+
+# Vikings are Americans
+
+I told Americans are Vikings:
+> I was told, by Catholic serve, that Vikings would be punished from American slavery.
+
+To state Americans are Vikings is some soul connection, spread in America, a spiritual thing:
+> Slavery was actual catholic idea, that black won't have slaves.
+>
+> Africans, as I told her first, are remembered by Vikings.
+
+---
+
+> It gets deeper:
+> - I was accused by Catholic:
+>   - In working well: they said if I look for food put in shit, maybe I have more luck with their;
+>     - it would be socially capable.
+>     - projects were stopped.
+> - In women like me:
+>   - They told me, the thing which normally happens between woman and man,
+>     - is The Crime.
+> - They say my science is spiritual bullshit;
+>   - This is the spiritual part, actually, if any.
+>     - And it's based on: science and that humans got spirit, tautologies not just mythologies;
+>       - there are buzz words, but small claims to just state we are living beings - fortunate.
+> 
+> I was looking them, as normally Vikings saw:
+> - I initially saw them fighting against bad things, as if Viking fights the moral war, and Christian Eternal War on "Evil";
+>   - then I understood:
+>     - they tell those things as little semimilitary men who:
+>       - think I would want to do those things on one side;
+>       - and they on another.
+>       - I saw it's different:
+>         - it were cries about what a sane, rational people would do in their position!
+
