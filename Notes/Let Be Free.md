@@ -1,3 +1,9 @@
+![Let Be Free](Illustrations/LetBeFreeCover.jpeg)
+
+<br>
+
+---
+
 Many people project their psychology upon others (C.G.Jung - on Projection, [Chapter XI](https://archive.org/details/psychological_types)).
 
 Once I told a woman that we, where I belong, are going to live in our new society;
