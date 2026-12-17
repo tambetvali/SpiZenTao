@@ -4,6 +4,8 @@
 
 <br>
 
+[Home Page](https://github.com/tambetvali/SpiZenTao/blob/main/SpiBody2/Be%20Free.md) for this long document, with it's content short and clear.
+
 # Common Politeness
 
 ![First Image](Illustrations/FreeFirstImage.jpeg)
