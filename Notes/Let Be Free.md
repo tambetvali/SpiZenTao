@@ -2128,6 +2128,11 @@ And remember:
 
 ---
 
+The [Chapter 16](https://github.com/tambetvali/SpiZenTao/blob/main/Notes/Let%20Be%20Free%20-%20and%20Fair,%20Wise,%20Intelligent.md) is in separate file.
+- Added Chapter.
+
+---
+
 # Conclusion: The Freedom to Begin
 
 There is a point at which understanding must become action.
