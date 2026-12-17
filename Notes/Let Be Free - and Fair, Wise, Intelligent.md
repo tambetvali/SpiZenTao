@@ -1,4 +1,4 @@
-![Let Be Free](Gfx/LetBeFree.jpeg)
+![Let Be Free](Illustrations/LetBeFree.jpeg)
 
 <br>
 
