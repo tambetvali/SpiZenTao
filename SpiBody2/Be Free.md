@@ -1,3 +1,9 @@
+![Be Free!](Be%20Free.png)
+
+<br>
+
+---
+
 # Common Politeness
 
 They say girls come and go. People come and go. Your favourites and stars just come and go, if they talk more than 5 minutes and a signature at all.
