@@ -272,6 +272,10 @@ The point is to avoid making your entire life dependent on the assumption that n
 
 # 
 
+![Third Image](Illustrations/FreeThirdImage.jpeg)
+
+<br>
+
 There is a particular freedom in accepting that even betrayal can have its place in life.
 
 Not because betrayal is good.
