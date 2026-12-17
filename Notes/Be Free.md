@@ -1,4 +1,14 @@
+![Cover](Illustrations/FreeCover.jpeg)
+
+***Strength keeps it together - and apart.***
+
+<br>
+
 # Common Politeness
+
+![First Image](Illustrations/FreeFirstImage.jpeg)
+
+<br>
 
 _On freedom, non-attachment, personal boundaries, trust, perception, and the natural evolution of life._
 
@@ -22,6 +32,10 @@ Perhaps common politeness begins with recognising this freedom in everyone, incl
 ## 1\. The Freedom of Coming and Going
 
 # 
+
+![Second Image A](Illustrations/FreeSecondImageA.jpeg)
+
+<br>
 
 In the Buddhist world:
 
@@ -55,6 +69,10 @@ Calm does not mean that nothing ever happens. It means that what happens does no
 ## 2\. Trust Without Possession
 
 # 
+
+![Second Image B](Illustrations/FreeSecondImageB.jpeg)
+
+<br>
 
 In this philosophy:
 
@@ -98,6 +116,10 @@ After all, life is constantly doing so.
 ## 3\. The Independent Walker
 
 # 
+
+![Second Image C](Illustrations/FreeSecondImageC.jpeg)
+
+<br>
 
 This is Buddhist, Daoist, and perhaps also the philosophy of a walking Goth or Viking standing on their own.
 
@@ -391,3 +413,9 @@ But the shared courtesy of allowing life to move, while treating what passes thr
 **Thus spoke the masters.**
 
 _And thus, the practice continues._
+
+---
+
+<br>
+
+![Ending](Illustrations/FreeEnding.jpeg)
