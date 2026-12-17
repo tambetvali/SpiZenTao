@@ -85,4 +85,4 @@ Spi was made from Spiritual, utilizing the cold and more scientifically sounding
 
 It is the prefix which unites my work on spiritual basis, and sounds cold like "business" or "science", because tautologies often come without cognition - it's AI or robot mode; it's tautological model mode for real spirituality, which happens as inside cognition, focus, science and letting go.
 
-![Part 6 — Karmic Law (R & T)](Images/Image_Part6_KarmicLaw.jpg)
+![Part 6 — Karmic Law (R & T)](../Images/Image_Part6_KarmicLaw.jpg)
