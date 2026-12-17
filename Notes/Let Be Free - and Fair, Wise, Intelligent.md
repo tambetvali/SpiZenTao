@@ -1,3 +1,20 @@
+***I saw the Goodbaderness, unlike Zen, is telling - your doubts and fears. Those ruin you. Because they ruin everybody.***
+- It's not the experience - the rise, the fortune, the understanding what is yours is experience;
+  - the projection of ruins you call psychological, because you say:
+    - Rational is irrational.
+    - Therefore I never open my eyes and mouth;
+      - and never see it.
+    - But:
+      - The truth is the win;
+      - the gain;
+      - the other person.
+        - It cannot be axiomatic failure at every attempt;
+          - but leave those staters free, in world they could see:
+            - Buddha said: for all, just what they got and understand, just not the Hungry Demons and deliberate Teachers for all under the stones and the mud!
+            - It said: no pearls for pigs. This means - if it's all they see, that to do is impossible, then do not doing.
+
+---
+
 Write also about this - you tell the girl you leave it open; maybe love, maybe work, maybe nothing, maybe just a chattle. They think you *rationalized*, and that the *rational* form is evil - and that you fake. Just because it does not exist.
 
 > Not whether fortune exists is the matter:
@@ -440,3 +457,137 @@ Do not argue unnecessarily.
 Continue living.
 
 **That, too, is letting go.**
+
+---
+
+Chapter 17., the last, with separate task:
+
+> ***I saw the Goodbaderness, unlike Zen, is telling - your doubts and fears. Those ruin you. Because they ruin everybody.***
+> 
+> - It's not the experience - the rise, the fortune, the understanding what is yours is experience;
+>   - the projection of ruins you call psychological, because you say:
+>     - Rational is irrational.
+>     - Therefore I never open my eyes and mouth;
+>       - and never see it.
+>     - But:
+>       - The truth is the win;
+>       - the gain;
+>       - the other person.
+>         - It cannot be axiomatic failure at every attempt;
+>           - but leave those staters free, in world they could see:
+>             - Buddha said: for all, just what they got and understand, just not the Hungry Demons and deliberate Teachers for all under the stones and the mud!
+>             - It said: no pearls for pigs. This means - if it's all they see, that to do is impossible, then do not doing.
+
+## 17. The Ruins of Fear
+
+I saw the Goodbaderness, unlike Zen, is telling:
+
+Your doubts and fears.
+
+Those ruin you.
+
+Because they can ruin everybody.
+
+But it is not the experience that ruins you.
+
+The rise, the fortune, the understanding, the discovery of what is yours — these are experiences.
+
+The problem is the projection of ruins onto experience itself.
+
+You anticipate failure before you have tried.
+
+You imagine loss before you have gained.
+
+You interpret uncertainty as danger, and possibility as something already destroyed.
+
+And then you say:
+
+Rational is irrational.
+
+Therefore, I must never open my eyes or my mouth.
+
+And consequently, I never see it.
+
+### The Experience Is Not the Enemy
+
+There is a difference between experiencing something and imagining its destruction.
+
+You can try.
+You can gain.
+You can lose.
+You can understand.
+You can discover another person.
+
+These are real experiences.
+
+But when you allow psychological fear to determine their meaning beforehand, you are no longer experiencing what is there.
+
+You are experiencing your own projection.
+
+The truth is in the actual encounter:
+
+- The win.
+- The gain.
+- The opportunity.
+- The other person.
+- What is genuinely possible between you.
+
+It cannot be that every attempt must be an axiomatic failure.
+
+An unsuccessful attempt is an experience, not proof that all future attempts are impossible.
+
+And a possibility is not a failure simply because you cannot guarantee its outcome.
+
+### Let People See What They Can See
+
+Some people cannot understand what you are trying to show them.
+
+Some see only danger.
+Some see only loss.
+Some interpret every possibility through their own fears.
+
+And some deliberately teach others to see the same limitations.
+
+But they are free.
+
+Buddha's teaching reminds us that people receive and understand according to their own capacity.
+
+You cannot force understanding.
+
+You cannot give pearls to those who cannot recognise their value.
+
+And you cannot make another person see a possibility merely by insisting that it exists.
+
+This does not make them your enemies.
+
+It means you should understand where your effort can be meaningful.
+
+### Do Not Do the Impossible
+
+There is wisdom in knowing when not to continue.
+
+If someone sees only impossibility, you do not have to spend your life proving possibility to them.
+
+If someone refuses to see, you do not have to close your own eyes.
+
+If someone interprets every rational explanation as irrational, you do not have to abandon reason.
+
+Let them remain free in what they understand.
+
+And remain free in what you can experience, discover, and make real.
+
+The point is not to win every argument.
+
+The point is to recognise what is real and worthwhile.
+
+Do not confuse their limitations with the limits of the world.
+
+Do not confuse your fears with your future.
+
+And do not destroy an experience before it has had the chance to become one.
+
+**Let the experience happen.**
+
+**Let people be free.**
+
+**See what is there, rather than what fear tells you must be there.**
